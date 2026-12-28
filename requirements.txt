@@ -1,0 +1,22 @@
+# Google Colab, Python 3.13.18
+# CUDA builds recorded in results/runtime.json. Use the matching PyTorch wheel index.
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+timm==1.0.32
+transformers==5.24.1
+open_clip_torch==4.3.0
+diffusers==0.43.0
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+Pillow==13.0.0
+# Package versions below were not recorded. cv2 reported 4.14.0.
+opencv-python-headless
+matplotlib
+tqdm
+huggingface-hub
+safetensors
+accelerate
+ipywidgets
+ipython

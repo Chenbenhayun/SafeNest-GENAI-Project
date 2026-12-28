@@ -1,0 +1,11 @@
+scene,clip_label,source,frames,fps,width,height,seconds,check_count
+S01,non-violent,52.mp4,119,30.0,1920,1080,3.967,False
+S02,non-violent,10.mp4,159,30.0,1920,1080,5.3,False
+S03,non-violent,25.mp4,102,30.0,1920,1080,3.4,False
+S04,violent,110.mp4,111,30.0,1920,1080,3.7,False
+S05,violent,23.mp4,232,30.0,1920,1080,7.733,False
+S06,violent,114.mp4,178,30.0,1920,1080,5.933,False
+S07,non-violent,46.mp4,169,30.0,1920,1080,5.633,False
+S08,violent,20.mp4,106,30.0,1920,1080,3.533,False
+S09,non-violent,16.mp4,159,30.0,1920,1080,5.3,False
+S10,violent,80.mp4,138,30.0,1920,1080,4.6,False
